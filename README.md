@@ -22,7 +22,7 @@ Análise Léxica -> Análise Sintática -> Análise Semântica -> Geração de C
 │   └── test_sources/    # Códigos .c para teste
 └── generated_data/      # Resultados gerados
     ├── tokens/          # Listas de tokens
-    ├── errors/          # Relatórios de erros
+    ├── errors/          # Logs de erros
     └── trees/           # Imagens da AST (.png)
 ```
 
