@@ -1,4 +1,4 @@
-# Analisador Léxico e Sintático - Compiladores
+# Trabalho Final Compiladores
 
 Analisador Léxico e Sintático em python para a disciplina Compiladores do curso Ciências da Computação 8º semestre do IFCE Maracanaú.
 Analisa léxica e sintaticamente códigos em C, gerando tokens, erros e árvores sintáticas abstratas (AST).
