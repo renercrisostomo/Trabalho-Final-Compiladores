@@ -1,0 +1,5 @@
+Token(type='ID', lex='x', line=1, col=1)
+Token(type='EQUAL', lex='=', line=1, col=3)
+Token(type='NUM', lex='10', line=1, col=5)
+Token(type='SEMI', lex=';', line=1, col=7)
+Token(type='EOF', lex='', line=2, col=0)

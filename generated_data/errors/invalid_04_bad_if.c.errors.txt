@@ -1,0 +1,3 @@
+Esperado '(' (encontrado 'x') @ 2:8
+Esperado ';' (encontrado '{') @ 2:14
+Esperado declaração (tipo) @ 5:1

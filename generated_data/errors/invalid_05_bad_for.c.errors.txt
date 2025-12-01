@@ -1,0 +1,2 @@
+Esperado ';' (encontrado 'i') @ 2:20
+Esperado ';' (encontrado ')') @ 2:37
