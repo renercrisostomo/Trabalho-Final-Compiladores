@@ -1,8 +1,11 @@
 # Trabalho Final Compiladores
 
 Analisador Léxico e Sintático em python para a disciplina Compiladores do curso Ciências da Computação 8º semestre do IFCE Maracanaú.
+
 Analisa léxica e sintaticamente códigos em C, gerando tokens, erros e árvores sintáticas abstratas (AST).
-Ou seja, implementa as duas primeiras fases da compilação de código. Um compilador completo tem as fases: Análise Léxica -> Análise Sintática -> Análise Semântica -> Geração de Código Intermediário -> Otimização -> Geração de Código de Máquina.
+Ou seja, implementa as duas primeiras fases da compilação de código. Um compilador completo tem as fases:
+
+Análise Léxica -> Análise Sintática -> Análise Semântica -> Geração de Código Intermediário -> Otimização -> Geração de Código de Máquina.
 
 ## Estrutura do Projeto
 
